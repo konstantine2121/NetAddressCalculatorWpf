@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37710.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NetAddressCalculatorWpf", "NetAddressCalculatorWpf\NetAddressCalculatorWpf.csproj", "{FE652DD0-DF36-44AA-9335-D82DD52A5398}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NetAddressCalculator.Core", "NetAddressCalculator.Core\NetAddressCalculator.Core.csproj", "{B7CC4ABB-50F7-4BCB-B41C-FC9D74A237B1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NetAddressCalculator.Console", "NetAddressCalculator.Console\NetAddressCalculator.Console.csproj", "{395F8603-FC2B-499C-B67D-3169F59E6F24}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FE652DD0-DF36-44AA-9335-D82DD52A5398}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FE652DD0-DF36-44AA-9335-D82DD52A5398}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FE652DD0-DF36-44AA-9335-D82DD52A5398}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FE652DD0-DF36-44AA-9335-D82DD52A5398}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B7CC4ABB-50F7-4BCB-B41C-FC9D74A237B1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B7CC4ABB-50F7-4BCB-B41C-FC9D74A237B1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B7CC4ABB-50F7-4BCB-B41C-FC9D74A237B1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B7CC4ABB-50F7-4BCB-B41C-FC9D74A237B1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{395F8603-FC2B-499C-B67D-3169F59E6F24}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{395F8603-FC2B-499C-B67D-3169F59E6F24}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{395F8603-FC2B-499C-B67D-3169F59E6F24}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{395F8603-FC2B-499C-B67D-3169F59E6F24}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D022FB28-9012-4D34-8462-E5458B83831A}
+	EndGlobalSection
+EndGlobal
