@@ -5,8 +5,50 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:NetAddressCalculatorWpf"
         mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800">
-    <Grid>
+        Title="Network address calculator" Height="200" Width="320"
+        d:DataContext="{d:DesignInstance Type=local:MainWindowVM, IsDesignTimeCreatable=True}"
+        >
 
+    <Window.DataContext>
+        <local:MainWindowVM/>
+    </Window.DataContext>
+
+    <Grid>
+<!---
+        <Grid.RowDefinitions>
+            <RowDefinition />
+            <RowDefinition />
+            <RowDefinition />
+        </Grid.RowDefinitions>
+        -->
+
+        <StackPanel Orientation="Vertical">
+            <StackPanel Orientation="Horizontal">
+                <Label Content="Print IP/Prefix as example: "/>
+                <Label Content="{Binding Path=InputExample}" />
+            </StackPanel>
+
+            <TextBox x:Name="InputTextBox" 
+                     VerticalScrollBarVisibility="Hidden" 
+                     HorizontalScrollBarVisibility="Hidden"
+                     Text="{Binding Path=Input}" />
+
+            <Button x:Name="CalculateButton" 
+                    Content="Calculate network address"          
+                    Margin="5"
+                    Command="{Binding Path=CalculateNetworkAddressCommand}"/>
+
+            <TextBox x:Name="NetworkAddressTextBox" 
+                     VerticalScrollBarVisibility="Hidden" 
+                     HorizontalScrollBarVisibility="Hidden"
+                     Text="{Binding Path=NetworkAddress, Mode=OneWay}" />
+
+            <TextBox x:Name="ErrorTextBox" 
+                     VerticalScrollBarVisibility="Hidden" 
+                     HorizontalScrollBarVisibility="Hidden"
+                     Text="{Binding Path=Error, Mode=OneWay}" />
+
+        </StackPanel>
+        
     </Grid>
 </Window>

@@ -1,5 +1,4 @@
-﻿using System.Linq;
-using System.Net;
+﻿using System.Net;
 using NetAddressCalculator.Core;
 
 namespace NetAddressCalculator.Consol
