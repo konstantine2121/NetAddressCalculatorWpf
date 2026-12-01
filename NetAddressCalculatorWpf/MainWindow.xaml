@@ -43,10 +43,9 @@
                      HorizontalScrollBarVisibility="Hidden"
                      Text="{Binding Path=NetworkAddress, Mode=OneWay}" />
 
-            <TextBox x:Name="ErrorTextBox" 
-                     VerticalScrollBarVisibility="Hidden" 
-                     HorizontalScrollBarVisibility="Hidden"
-                     Text="{Binding Path=Error, Mode=OneWay}" />
+            <Label x:Name="ErrorLabel"
+                   Foreground="Red"
+                   Content="{Binding Path=Error, Mode=OneWay}" />
 
         </StackPanel>
         
