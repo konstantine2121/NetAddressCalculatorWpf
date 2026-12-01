@@ -30,15 +30,31 @@ internal class MainWindowVM : ObservableObject
         Error = string.Empty;
         NetworkAddress = string.Empty;
 
-        if (ValidateArgs(out var lineArgs) &&
-            IPv4Calculator.TryCalcualteNetworkAddress(lineArgs[0], uint.Parse(lineArgs[1]), out var address))
+        try
         {
-            NetworkAddress = address.ToString();
+            if (ValidateArgs(out var lineArgs) &&
+                IPv4Calculator.TryCalcualteNetworkAddress(lineArgs[0], uint.Parse(lineArgs[1]), out var address))
+            {
+                NetworkAddress = address.ToString();
+            }
+        }
+        catch (Exception ex)
+        {
+            Error += Environment.NewLine + ex.Message;
         }
     }
 
     private bool ValidateArgs(out string[] lineArgs)
     {
+        if (string.IsNullOrWhiteSpace(Input))
+        {
+
+            Error = "Empty line.";
+            lineArgs = new string[0];
+
+            return false;
+        }
+
         return 
             ValidateNumberOfArgs(Input, out lineArgs) &&
             ValidateIp(lineArgs[0]) &
@@ -64,7 +80,7 @@ internal class MainWindowVM : ObservableObject
                 return true;
             }
 
-            Error = "Invalid IP";
+            Error = "Invalid IP" + Environment.NewLine;
 
             return false;
         }
